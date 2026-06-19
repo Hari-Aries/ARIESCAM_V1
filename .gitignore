@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / local config
+*.env
+.env
+hostapd.conf
+
+# Helper scripts (may contain tokens) - never commit
+*.bat
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Captures / media output
+captures/
+*.h264
+*.mp4

@@ -1,0 +1,12 @@
+[Unit]
+Description=ARIESCAM Drone Capture
+After=network.target
+
+[Service]
+User=aerobot
+WorkingDirectory=/home/aerobot/drone-capture
+ExecStart=/home/aerobot/drone-capture/venv/bin/python3 /home/aerobot/drone-capture/app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

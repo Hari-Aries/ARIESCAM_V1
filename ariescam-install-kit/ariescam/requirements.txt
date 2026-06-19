@@ -1,0 +1,9 @@
+# Pure-Python deps, installed INSIDE the venv.
+# NOTE: picamera2 is NOT here — it comes from apt (python3-picamera2) and is
+# reached via `python3 -m venv --system-site-packages`. Do not pip-install it.
+flask
+flask-cors
+piexif
+pillow
+psutil
+pyserial

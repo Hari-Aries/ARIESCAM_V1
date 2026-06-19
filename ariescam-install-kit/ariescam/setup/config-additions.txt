@@ -1,0 +1,10 @@
+# Append to the [all] section of /boot/firmware/config.txt
+# Frees the PL011 UART for the GPS module (disable-bt) and steadies the
+# UART clock (core_freq) on the Pi Zero 2 W.
+enable_uart=1
+dtoverlay=disable-bt
+core_freq=250
+
+# Status LED — heartbeat indicator on GPIO17 (pin 11) -> 330R -> LED -> GND (pin 9).
+# Pulses while running, stops at halt (safe-to-unplug cue). Optional hardware.
+dtoverlay=gpio-led,gpio=17,label=ariescam_pwr,trigger=heartbeat

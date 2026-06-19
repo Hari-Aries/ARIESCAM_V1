@@ -1,0 +1,2 @@
+@reboot /home/aerobot/drone-capture/boot_setup.sh
+@reboot /home/aerobot/drone-capture/start_hotspot.sh

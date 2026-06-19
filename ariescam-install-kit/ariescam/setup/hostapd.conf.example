@@ -1,0 +1,9 @@
+interface=wlan0
+driver=nl80211
+ssid=ARIESCAM_Drone
+hw_mode=g
+channel=7
+wpa=2
+wpa_passphrase=CHANGE_ME_min_8_chars
+wpa_key_mgmt=WPA-PSK
+rsn_pairwise=CCMP

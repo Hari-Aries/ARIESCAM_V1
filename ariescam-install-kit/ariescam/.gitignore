@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Runtime data — never commit captures or the database
+photos/
+thumbnails/
+sessions/
+sessions.db
+sessions.db.*
+
+# Cruft
+*.bak*
+nohup.out
+
+# Secret: keep the real hotspot config out of git (use hostapd.conf.example)
+setup/hostapd.conf
